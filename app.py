@@ -7,6 +7,7 @@ from modelo_sensor import LecturaSensor
 load_dotenv()
 
 servidor_web = Flask(__name__)
+app = servidor_web
 
 historial_lecturas = []
 
